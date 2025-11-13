@@ -107,6 +107,7 @@ function Products() {
                     className="card-img-top"
                     src={props.img}
                     style={{ height: "400px" }}
+                    alt={props.name || "Product image"}
                   />
                   <div className="card-body">
                     <h1>{props.name}</h1>
